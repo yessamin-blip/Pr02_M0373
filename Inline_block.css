@@ -1,0 +1,95 @@
+div, nav,ul,li,article,header,p,h1{
+
+    display: inline-block;
+    position: relative;
+    width: 100%;
+    vertical-align: top;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+}
+body {
+  background-color: gray;
+}
+
+.cajasDeCajas{
+  display: inline-block;
+  width: 72%;
+}
+.caixaVerd {
+  background-color: rgb(181, 217, 127);
+  display: inline-block;
+  vertical-align: top;
+  width: 70%;
+  height: 160px;
+  padding: 20px;
+  text-align: left;
+}
+
+.caixaVerd > div > img {
+  display: inline-block;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+#caixa_central {
+  display: inline-block;
+  vertical-align: top;
+  width: 70%;
+  height: 300px;
+  padding: 20px;
+
+
+}
+.caixas {
+  display: inline-block;
+  padding-right: 25px;
+  padding-top: 15px;
+  padding-left: 15px;
+  margin-bottom: 20px;
+  background-color: rgb(62, 61, 61);
+}
+.caixas img {
+  width: 35%;
+  padding-right: 2px;
+  display: inline-block;
+  vertical-align: middle;
+}
+.caixas p {
+  width: 60%;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.caixa_dreta {
+  text-align: right;
+  background-color: rgb(250, 207, 143);
+  vertical-align: top;
+  width: 27%;
+}
+
+a{
+  display: inline-block;
+  color: white;
+  font-size: 16pt;
+  line-height: 18pt;
+}
+nav{
+  display: inline-block;
+  text-align: left;
+  margin-top: 20px;
+  margin-left: 20px;
+}
+.caixa_dreta>div {
+  display: inline-block;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.caixa_dreta>div>img {
+  display: inline-block;
+  width: 200px;
+  height: 150px;
+  margin: 30px;
+
+}

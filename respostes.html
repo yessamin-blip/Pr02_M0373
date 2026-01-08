@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0" />
+    <title>Cuestionario</title>
+  </head>
+  <body>
+    <h1>Respuestas</h1>
+
+    <h2>a. Sobre el display INLINE-BLOCK</h2>
+    <ol>
+      <li>
+        <p>¿Cómo podemos situar una caja al lado de otra?</p>
+        Utilizando display: inline-block; en las cajas. Esto permite que las
+        cajas se coloquen una al lado de otra manteniendo propiedades de bloque.
+      </li>
+      <li>
+        <p>¿Qué pasa si una caja no cabe al lado?</p>
+        La siguiente caja se desplaza a la línea inferior, comenzando una nueva
+        fila.
+      </li>
+      <li>
+        <p>¿Para qué sirve la propiedad "vertical-align"?</p>
+        Permite alinear verticalmente las cajas que son inline-block respecto a
+        la línea base u otras opciones como top, middle o bottom.
+      </li>
+      <li>
+        <p>¿Cómo podemos centrar una caja dentro de otra?</p>
+        Utilizando text-align: center; en el contenedor para alinear
+        horizontalmente o combinando display: flex; justify-content: center;
+        align-items: center; para centrar completamente.
+      </li>
+    </ol>
+
+    <h2>b. Sobre el display FLEX-BOX</h2>
+    <ol>
+      <li>
+        <p>¿Cómo podemos crear filas?</p>
+        Asignando display: flex; al contenedor; por defecto los elementos hijos
+        se colocan en fila (flex-direction: row;).
+      </li>
+      <li>
+        <p>¿Para qué sirve flex-wrap?</p>
+        Permite que los elementos hijos pasen a la siguiente línea si no caben
+        en una sola fila (flex-wrap: wrap).
+      </li>
+      <li>
+        <p>
+          ¿Para qué sirven las propiedades flex-grow, flex-shrink y flex-basis?
+        </p>
+        <ul>
+          <li>
+            flex-grow: cuánto puede crecer el elemento si hay espacio
+            disponible.
+          </li>
+          <li>
+            flex-shrink: cuánto puede reducirse si no hay suficiente espacio.
+          </li>
+          <li>
+            flex-basis: tamaño inicial del elemento antes de repartir espacio
+            extra.
+          </li>
+        </ul>
+      </li>
+    </ol>
+
+    <h2>c. Sobre el display GRID-LAYOUT</h2>
+    <ol>
+      <li>
+        <p>¿Cómo indicamos el número de filas y columnas de la grid?</p>
+        Con grid-template-rows y grid-template-columns.
+      </li>
+      <li>
+        <p>
+          ¿Cómo indicamos cuántas filas y/o columnas ocupa un área de la grid?
+        </p>
+        Con grid-row y grid-column o combinando grid-area.
+      </li>
+      <li>
+        <p>¿Qué indican column-gap y row-gap?</p>
+        La distancia entre columnas (column-gap) y filas (row-gap) de la grid.
+      </li>
+      <li>
+        <p>¿Qué indica la propiedad grid-area?</p>
+        Define la posición y tamaño de un elemento dentro de la grid combinando
+        la fila inicial, fila final, columna inicial y columna final.
+      </li>
+    </ol>
+  </body>
+</html>

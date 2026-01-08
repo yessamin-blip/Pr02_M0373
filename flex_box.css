@@ -1,0 +1,91 @@
+div, nav,ul,li,article,header,p,h1{
+
+    display: inline-block;
+    position: relative;
+    width: 100%;
+    vertical-align: top;
+    overflow: hidden;
+   
+}
+
+.caja_header{
+    display: flex;
+    background-color: rgb(209, 240, 146);
+}
+.caja_titulo{
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 60%;
+    background-color: white;
+    height: 20%;
+    
+}
+
+.caja_titulo h1{
+    display: flex;
+    justify-content: center;
+}
+.caja_links{
+    display: flex;
+    width: 39%;
+    background-color: rgb(159, 218, 218);
+}
+    
+.caja_links> ul > li{
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-left: 13%;
+    text-decoration: underline;
+    width: 35%;
+}  
+
+.caixa_centro{
+    background-color: gray;
+    
+}
+
+.caixa_centro h1{
+    margin-left: 25%;
+    display: flex;
+    width: 50%;
+    justify-content: center;
+    background-color: white;
+}
+.caixa_centro img{
+    display: flex;
+    width: 350px;
+    text-align: center;
+    margin: auto;
+}
+.caja_footer{
+
+    display: flex;
+    justify-content: space-between;
+}
+.caja_footer h1{
+    text-align: center;
+    background-color: white;
+    margin-top: 0%;
+}
+
+.caja_footer div:first-of-type{
+    background-color: rgba(255, 204, 109, 0.871);
+}
+
+.caja_footer div:nth-of-type(2){
+
+    background-color: rgb(255, 255, 74);
+
+
+}
+.caja_footer img{
+    display: flex;
+     width: 60%;
+    margin: auto;   
+    margin-bottom: 20px;
+}
+
+
+
